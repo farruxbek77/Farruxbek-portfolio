@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="Dev.png">
+    <title>Farruxbek - Frontend Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="#home" class="logo">● Farruxbek_dev</a>
+            <ul class="nav-menu">
+                <li><a href="#home">Bosh sahifa</a></li>
+                <li><a href="#about">Men haqimda</a></li>
+                <li><a href="#skills">Ko'nikmalar</a></li>
+                <li><a href="#contact">Bog'lanish</a></li>
+            </ul>
+            <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Farruxbek</h1>
+                <p class="hero-subtitle">Dasturchi. Tadbirkor. Qiymat yaratuvchi.</p>
+                <p class="hero-description">
+                    Men zamonaviy veb-ilovalarni yarataman, ularning ishlashi, foydalanuvchi tajribasi
+                    va kengaytirilishi mumkinligiga e'tibor qarataman. To'liq stek dasturchisi sifatida
+                    men g'oyani kuchli raqamli yechimga aylantiraman.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#skills" class="btn btn-primary">
+                        <span>Ishlarimni ko'rish</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">Bog'lanish</a>
+                </div>
+                <div class="scroll-indicator">
+                    <span><i class="bi bi-stars" aria-hidden="true"></i> silliq scroll • nozik parallax • professional
+                        porlash</span>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <div class="glow-effect"></div>
+                    <div class="profile-circle">
+                        <img src="Farrux.dev.jpg" alt="Farruxbek">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container about-container">
+            <div class="about-image">
+                <div class="about-image-wrapper">
+                    <img src="Farrux.jpg" alt="About">
+                </div>
+            </div>
+            <div class="about-content">
+                <h2 class="section-title">Men haqimda</h2>
+                <p class="section-subtitle">Kod va dizayn ta'sirini birlashtirvchi zamonaviy mahsulotlar yaratish.</p>
+                <p class="about-text">
+                    Men to'liq stek dasturchisi, tadbirkor va murabbiy bo'lib, haqiqiy qiymat beradigan
+                    mahsulotlarni yaratishga yo'naltirilganman. Texnik bajarishni biznes strategiyasi bilan
+                    uyg'unlashtirish, foydalanuvchi tajribasini o'ylash va kuchli raqamli yechimlar yaratish
+                    bo'yicha tajribaga egaman.
+                </p>
+                <div class="about-features">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-briefcase-fill icon-secondary" aria-hidden="true"></i>
+                        </div>
+                        <h3>Professional</h3>
+                        <p>Kod va dizayn ta'sirini birlashtirvchi</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-lightbulb-fill icon-yellow" aria-hidden="true"></i>
+                        </div>
+                        <h3>Tadbirkorlik</h3>
+                        <p>Biznes strategiyasi bilan moslashtirish</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-palette-fill icon-blue" aria-hidden="true"></i></div>
+                        <h3>Ijodiy</h3>
+                        <p>Foydalanuvchi tajribasini o'ylash</p>
+                    </div>
+                </div>
+                <div class="progress-timeline">
+                    <div class="timeline-line"></div>
+                    <div class="timeline-points">
+                        <span>Boshlanish</span>
+                        <span>Rivojlanish</span>
+                        <span>Hozir</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Mening texnologiyalarim</h2>
+            <p class="section-subtitle">Men kod dunyosi va biznes tillarini gaplashaman.</p>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="category-title">Backend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-progress="88">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="bi bi-circle-fill skill-icon green"
+                                        aria-hidden="true"></i> Node.js</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                            <div class="skill-stars">⭐⭐⭐⭐</div>
+                        </div>
+                        <div class="skill-item" data-progress="85">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="bi bi-lightning-fill skill-icon orange"
+                                        aria-hidden="true"></i> Express.js</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                            <div class="skill-stars">⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Database</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-progress="82">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="bi bi-leaf-fill skill-icon green"
+                                        aria-hidden="true"></i> MongoDB</span>
+                                <span class="skill-percent">82%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                            <div class="skill-stars">⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Other</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-progress="90">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="bi bi-github skill-icon" aria-hidden="true"></i>
+                                    GitHub</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                            <div class="skill-stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <div class="skill-item" data-progress="76">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="bi bi-palette-fill skill-icon"
+                                        aria-hidden="true"></i> Figma</span>
+                                <span class="skill-percent">76%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                            <div class="skill-stars">⭐⭐⭐⭐</div>
+                        </div>
+                        <div class="skill-item" data-progress="80">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="bi bi-send-fill skill-icon" aria-hidden="true"></i>
+                                    Postman</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                            <div class="skill-stars">⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </div>
+
+    <section id="contact" class="contact">
+        <div class="container contact-container">
+            <div class="contact-form-wrapper">
+                <h2 class="section-title">Birga ishlaymiz</h2>
+                <p class="section-subtitle">Loyihangiz g'oyasi yoki savol bo'lsa, menga murojaat qiling.</p>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label>Ismingiz</label>
+                        <input type="text" name="name" placeholder="Ismingizni kiriting" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Telegram foydalanuvchi nomi</label>
+                        <input type="text" name="telegram" placeholder="@foydalanuvchi_nomi" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Xabar</label>
+                        <textarea name="message" rows="5" placeholder="Loyihangiz haqida yozing" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <span>Xabarni yuborish</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M2 10L18 2L10 18L8 11L2 10Z" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </button>
+                </form>
+            </div>
+            <div class="contact-info-wrapper">
+                <div class="contact-info-section">
+                    <h3>Aloqa ma'lumotlari</h3>
+                    <div class="contact-item">
+                        <span class="contact-icon"><i class="bi bi-telephone-fill icon-primary"
+                                aria-hidden="true"></i></span>
+                        <div>
+                            <strong>Telefon :</strong>
+                            <p>+998 91 242 13 08</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon"><i class="bi bi-geo-alt-fill icon-primary"
+                                aria-hidden="true"></i></span>
+                        <div>
+                            <strong>Manzil :</strong>
+                            <p>G'ijduvon, Buxoro, O'zbekiston</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-info-section">
+                    <h3>Ish vaqti</h3>
+                    <div class="contact-item">
+                        <span class="contact-icon"><i class="bi bi-clock-fill icon-primary"
+                                aria-hidden="true"></i></span>
+                        <div>
+                            <p>Dushanba-Yakshanba : 24/7</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-info-section">
+                    <h3>Elektron pochta</h3>
+                    <div class="contact-item">
+                        <span class="contact-icon"><i class="bi bi-envelope-fill icon-primary"
+                                aria-hidden="true"></i></span>
+                        <div>
+                            <a href="mailto:farruxbeksadulloyev@gmail.com">farruxbeksadulloyev@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-info-section">
+                    <h3>Meni toping</h3>
+                    <div class="social-links">
+                        <a href="https://github.com/farruxbek77" target="_blank" rel="noopener noreferrer"
+                            aria-label="GitHub">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                            </svg>
+                        </a>
+                        <a href="https://t.me/farruxbek_dev" target="_blank" rel="noopener noreferrer"
+                            aria-label="Telegram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="quick-response">
+                    <h4>Tez javob</h4>
+                    <p>Xabarlaringizga odatda 24 soat ichida javob beraman. Shoshilinch holatlarda telegram orqali
+                        bog'laning.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <a href="#home" class="footer-logo">● Farruxbek_dev</a>
+                <p>Kod, dizayn va biznes ta'sirini birlashtirvchi zamonaviy mahsulotlar yaratish.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Navigatsiya</h4>
+                    <a href="#home">Bosh sahifa</a>
+                    <a href="#about">Men haqimda</a>
+                    <a href="#skills">Ko'nikmalar</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Loyihalar</h4>
+                    <a href="#contact">Bog'lanish</a>
+                </div>
+            </div>
+            <div class="footer-social">
+                <a href="https://github.com/farruxbek77" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="mailto:farruxbeksadulloyev@gmail.com">Gmail</a>
+                <a href="https://t.me/farruxbek_dev" target="_blank" rel="noopener noreferrer">Telegram</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Farruxbek. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
